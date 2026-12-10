@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# Murtaza Vora — Personal Portfolio
-=======
 # Gunjan Paladiya — Personal Portfolio
 >>>>>>> origin/main
 
