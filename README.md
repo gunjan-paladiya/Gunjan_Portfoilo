@@ -1,5 +1,4 @@
 # Gunjan Paladiya — Personal Portfolio
->>>>>>> origin/main
 
 A production-ready, interactive personal portfolio website for **Murtaza Vora**, engineered with Next.js 15, React 19, TypeScript, Tailwind CSS v4, and Lenis smooth scrolling.
 
